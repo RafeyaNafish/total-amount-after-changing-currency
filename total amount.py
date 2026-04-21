@@ -1,0 +1,5 @@
+amount_peso =int(input("Enter amount in peso:"))
+amount_sol =int(input("Enter amount in sol:"))
+amount_real =int(input("Enter amount in real:"))
+total = (amount_peso * 0.057) + (amount_sol * 0.29) + (amount_real * 0.19)
+print (total)
